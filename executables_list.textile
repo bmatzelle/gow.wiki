@@ -3,6 +3,7 @@ Below is the full list of Gow executables with version numbers included.
 * agrep 3.37
 * ansi2knr 
 * basename 1.9.4
+* bash 2.03
 * bc 1.05
 * bison 1.28
 * bunzip2 1.0.1
@@ -70,18 +71,18 @@ Below is the full list of Gow executables with version numbers included.
 * ncftp 3.1.8
 * nl 2.0
 * od 2.0
-* pageant 0.57
+* pageant 0.60
 * paste 2.5
 * patch 2.0
 * pathchk 1.9.4
 * pclip 1.0
-* plink 0.57
+* plink 0.60
 * pr 2.0
 * printenv 1.9.4
 * printf 1.9.4
-* pscp 0.57
-* psftp 0.57
-* putty 0.57
+* pscp 0.60
+* psftp 0.60
+* putty 0.60
 * puttygen 0.57
 * pwd 
 * recode 3.6
@@ -114,7 +115,7 @@ Below is the full list of Gow executables with version numbers included.
 * unexpand 2.0
 * uniq 2.0
 * unix2dos 
-* unrar 3.00 beta 7
+* unrar 3.4.3
 * unshar 4.1
 * unzip 2.3
 * uudecode 4.1
@@ -127,4 +128,4 @@ Below is the full list of Gow executables with version numbers included.
 * xargs 4.1
 * yes 1.9.4
 * zcat 1.2.4
-* zip 2.3
+* zip 3.0
