@@ -2,14 +2,14 @@ h1. Gow - The lightweight alternative to Cygwin
 
 h2. Introduction
 
-Gow is the lightweight alternative to Cygwin.  It uses a convenient Windows installer that installs about 130 extremely useful [[UNIX applications|executables_list]] compiled as native win32 binaries.  It is designed to be as small as possible, about 10 MB, as opposed to Cygwin which can run well over 100 MB depending upon options.  
+Gow is the lightweight alternative to Cygwin.  It uses a convenient "Windows installer":http://bit.ly/cop1wN that installs about 130 extremely useful [[UNIX applications|executables_list]] compiled as native win32 binaries.  It is designed to be as small as possible, about 10 MB, as opposed to Cygwin which can run well over 100 MB depending upon options.  
 
 h2. Features and Benefits
 
 * Small, light subset (about 10 MB) of of very [[useful UNIX binaries|executables_list]] that do not have decent installers.  
 * All binaries are conveniently installed into the Windows PATH so they are accessible from a command-line window.  
 * Easy to install and remove, all files contained in a single directory in a standard C:\Program Files path.  
-* Adds a Windows Explorer shell window so that you can right-click on any directory and open a command (cmd.exe) window from that directory.  
+* Adds a "Windows Explorer shell window":http://bit.ly/9Pk1us so that you can right-click on any directory and open a command (cmd.exe) window from that directory.  
 * All commands are kept up to date for security. 
 
 h2. Documentation and Links
