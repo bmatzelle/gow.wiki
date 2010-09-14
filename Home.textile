@@ -14,7 +14,6 @@ h2. Features and Benefits
 
 h2. Documentation and Links
 
-* "Home page":http://wiki.github.com/bmatzelle/gow/
 * [[Change log|change_log]]
 * "Download":http://github.com/bmatzelle/gow/downloads
 * [[Executables list|executables_list]]
