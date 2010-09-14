@@ -12,6 +12,20 @@ h2. Features and Benefits
 * *Included in PATH*: All binaries are conveniently installed into the Windows PATH so they are accessible from a command-line window.  
 * *Stable binaries*: All commands are kept up to date but also as stable as possible.  
 
+h2. Application Highlights
+
+Below are just a few of the [[130 applications|executables_list]] found in Gow.  
+
+* *Shell scripting*: bash, zsh
+* *Compression*: gzip, zip, bzip2, compress
+* *SSH*: putty, psftp, pscp, pageant, plink
+* *Download/upload*: cURL, wget
+* *FTP*: NcFTP
+* *Editing*: vim
+* *Text search/view*: grep, agrep, less, cat, tail, head
+* *File system*: mv, cp, du, ls, pwd, rmdir, whereis
+* *Development*: make, diff, diff3, sleep, cvs, dos2unix, unix2dos
+
 h2. Documentation and Links
 
 * [[Change log|change_log]]
