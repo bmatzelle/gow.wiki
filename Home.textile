@@ -18,6 +18,7 @@ h2. Documentation and Links
 * "Download":http://github.com/bmatzelle/gow/downloads
 * [[Executables list|executables_list]]
 * [[Frequently Asked Questions - FAQ|faq]]
+* [[Gow command|gow_command]]
 * "Unix command reference":http://www.pixelbeat.org/cmdline.html
 
 h2. History
