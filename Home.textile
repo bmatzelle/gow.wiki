@@ -23,3 +23,7 @@ h2. Documentation and Links
 h2. License
 
 All source code is released under the open source "MIT license":http://www.opensource.org/licenses/mit-license.php which allows you to use it in any proprietary product.  All binaries are licensed under various licenses, mainly GPL.  
+
+h2. Feedback
+
+Please send feedback to bmatzelle [at] gmail [dot] com
