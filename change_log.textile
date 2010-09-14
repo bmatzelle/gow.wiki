@@ -1,3 +1,14 @@
+Below is list of the changes made between each Gow release.  
+
+h2. 0.4.0 (2010-07-23)
+
+* Added bash 2.03 thanks to "Steve Kemp":http://www.steve.org.uk/Software/bash/.
+* Updated UnRar to 3.4.3.  
+* Updated putty, pageant, psftp, pscp and plink to 0.60.
+* Added "--list" option to the [[gow script|gow_command]] to list all executables.  Added "--version" and "--help" options too.  
+* Upgraded NSIS installer files to 2.46 which includes Windows 7 support.
+* Uninstaller now checks for prior installation and prompts to uninstall automatically.  
+
 h2. 0.3.0 (2010-07-14)
 
 * First public release.  
