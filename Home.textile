@@ -9,7 +9,7 @@ h2. Features and Benefits
 * Small, light subset (about 10 MB) of of very [[useful UNIX binaries|executables_list]] that do not have decent installers.  
 * All binaries are conveniently installed into the Windows PATH so they are accessible from a command-line window.  
 * Easy to install and remove, all files contained in a single directory in a standard C:\Program Files path.  
-* Adds a "Windows Explorer shell window":http://bit.ly/9Pk1us so that you can right-click on any directory and open a command (cmd.exe) window from that directory.  
+* Adds a Windows Explorer shell window ("screenshot":http://bit.ly/9Pk1us) so that you can right-click on any directory and open a command (cmd.exe) window from that directory.  
 * All commands are kept up to date for security. 
 
 h2. Documentation and Links
