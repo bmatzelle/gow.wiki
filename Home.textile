@@ -6,7 +6,7 @@ Gow (Gnu On Windows) is the lightweight alternative to Cygwin.  It uses a conven
 
 h2. Features and Benefits
 
-* *Ultra light*: Small, light subset (about 10 MB) of of very [[useful UNIX binaries|executables_list]] that do not have decent installers.  
+* *Ultra light*: Small, light subset (about 10 MB) of of very [[useful UNIX binaries|executables_list]] that do not have decent installers (until now!).  
 * *Shell window from any directory*: Adds a Windows Explorer shell window ("screenshot":http://bit.ly/9Pk1us) so that you can right-click on any directory and open a command (cmd.exe) window from that directory.  
 * *Simple install/remove*: Easy to install and remove, all files contained in a single directory in a standard C:\Program Files path.  
 * *Included in PATH*: All binaries are conveniently installed into the Windows PATH so they are accessible from a command-line window.  
