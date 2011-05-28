@@ -121,7 +121,7 @@ Below is the full list of Gow executables with version numbers included.
 * uudecode 4.1
 * vim 6.3
 * wc 2.0
-* wget 1.10.2
+* wget 1.8.1
 * whereis 
 * which 2.4
 * whoami 1.9.4
