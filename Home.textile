@@ -12,7 +12,7 @@ h2. Features and Benefits
 * *Included in PATH*: All binaries are conveniently installed into the Windows PATH so they are accessible from a command-line window.  
 * *Stable binaries*: All commands are kept up to date but also as stable as possible.  
 
-h2. Application Highlights
+h2. Win32 Utilities Overview
 
 Below are just a few of the [[130 applications|executables_list]] found in Gow.  
 
