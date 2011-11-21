@@ -1,5 +1,13 @@
 Below is list of the changes made between each Gow release.  
 
+h2. 0.5.0 (2011-11-20)
+
+* Updated wget version to 1.11.4 with SSL
+* Updated cURL version to 7.23.1 with SSL
+* Added find 4.1 as gfind so that it doesn't interfere with Windows find.exe
+* Added sha1sum
+* Added rsync 0.0.2
+
 h2. 0.4.0 (2010-07-23)
 
 * Added bash 2.03 thanks to "Steve Kemp":http://www.steve.org.uk/Software/bash/.
