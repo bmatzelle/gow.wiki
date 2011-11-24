@@ -10,7 +10,7 @@ h2. Features and Benefits
 * *Shell window from any directory*: Adds a Windows Explorer shell window ("screenshot":http://bit.ly/9Pk1us) so that you can right-click on any directory and open a command (cmd.exe) window from that directory.  
 * *Simple install/remove*: Easy to install and remove, all files contained in a single directory in a standard C:\Program Files path.  
 * *Included in PATH*: All binaries are conveniently installed into the Windows PATH so they are accessible from a command-line window.  
-* *Stable binaries*: All commands are kept up to date but also as stable as possible.  
+* *Stable binaries*: All commands are stable and tested.  
 
 h2. Win32 Utilities Overview
 
