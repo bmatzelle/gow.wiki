@@ -1,10 +1,10 @@
-h1. Gow - The lightweight alternative to Cygwin
+# Gow - The lightweight alternative to Cygwin
 
-h2. Introduction
+## Introduction
 
 Gow (Gnu On Windows) is the lightweight alternative to Cygwin.  It uses a convenient "Windows installer":http://bit.ly/cop1wN that installs about 130 extremely useful [[open source UNIX applications|executables_list]] compiled as native win32 binaries.  It is designed to be as small as possible, about 10 MB, as opposed to Cygwin which can run well over 100 MB depending upon options.  
 
-h2. Features and Benefits
+## Features and Benefits
 
 * *Ultra light*: Small, light subset (about 10 MB) of very [[useful UNIX binaries|executables_list]] that do not have decent installers (until now!).  
 * *Shell window from any directory*: Adds a Windows Explorer shell window ("screenshot":http://bit.ly/9Pk1us) so that you can right-click on any directory and open a command (cmd.exe) window from that directory.  
@@ -12,7 +12,7 @@ h2. Features and Benefits
 * *Included in PATH*: All binaries are conveniently installed into the Windows PATH so they are accessible from a command-line window.  
 * *Stable binaries*: All commands are stable and tested.  
 
-h2. Win32 Utilities Overview
+## Win32 Utilities Overview
 
 Below are just a few of the [[130 applications|executables_list]] found in Gow.  
 
@@ -26,7 +26,7 @@ Below are just a few of the [[130 applications|executables_list]] found in Gow.
 * *File system*: mv, cp, du, ls, pwd, rmdir, whereis
 * *Development*: make, diff, diff3, sleep, cvs, dos2unix, unix2dos
 
-h2. Documentation and Links
+## Documentation and Links
 
 * [[Change log|change_log]]
 * "Download":http://github.com/bmatzelle/gow/downloads
@@ -35,14 +35,14 @@ h2. Documentation and Links
 * [[Gow command|gow_command]]
 * "Unix command reference":http://www.pixelbeat.org/cmdline.html
 
-h2. History
+## History
 
 Gow was used by "Vuzit LLC":http://vuzit.com/ for years on production hardware as well as all development machines.  In order to share the great product with the world as well as improve the quality it was released as an open source on July 14, 2010.  This isn't the only open source project associated by Vuzit.  The company has released several open source products that work with it's DocuPub platform: "VuzitJava":http://wiki.github.com/vuzit/vuzitjava/, "VuzitRuby":http://wiki.github.com/vuzit/vuzitruby/, "VuzitPHP":http://wiki.github.com/vuzit/vuzitphp/ and "Vuzit.Net":http://wiki.github.com/vuzit/vuzit.net/.  
 
-h2. License
+## License
 
 All source code is released under the open source "MIT license":http://www.opensource.org/licenses/mit-license.php which allows you to use it in any proprietary product.  All binaries are licensed under various licenses, mainly GPL.  
 
-h2. Feedback
+## Feedback
 
 Please send feedback to bmatzelle [at] gmail [dot] com
