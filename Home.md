@@ -2,12 +2,12 @@
 
 ## Introduction
 
-Gow (Gnu On Windows) is the lightweight alternative to Cygwin.  It uses a convenient "Windows installer":http://bit.ly/cop1wN that installs about 130 extremely useful [[open source UNIX applications|executables_list]] compiled as native win32 binaries.  It is designed to be as small as possible, about 10 MB, as opposed to Cygwin which can run well over 100 MB depending upon options.  
+Gow (Gnu On Windows) is the lightweight alternative to Cygwin.  It uses a convenient [Windows installer](http://bit.ly/cop1wN) that installs about 130 extremely useful [[open source UNIX applications|executables_list]] compiled as native win32 binaries.  It is designed to be as small as possible, about 10 MB, as opposed to Cygwin which can run well over 100 MB depending upon options.  
 
 ## Features and Benefits
 
 * *Ultra light*: Small, light subset (about 10 MB) of very [[useful UNIX binaries|executables_list]] that do not have decent installers (until now!).  
-* *Shell window from any directory*: Adds a Windows Explorer shell window ("screenshot":http://bit.ly/9Pk1us) so that you can right-click on any directory and open a command (cmd.exe) window from that directory.  
+* *Shell window from any directory*: Adds a Windows Explorer shell window ([screenshot](http://bit.ly/9Pk1us)) so that you can right-click on any directory and open a command (cmd.exe) window from that directory.  
 * *Simple install/remove*: Easy to install and remove, all files contained in a single directory in a standard C:\Program Files path.  
 * *Included in PATH*: All binaries are conveniently installed into the Windows PATH so they are accessible from a command-line window.  
 * *Stable binaries*: All commands are stable and tested.  
@@ -29,19 +29,19 @@ Below are just a few of the [[130 applications|executables_list]] found in Gow.
 ## Documentation and Links
 
 * [[Change log|change_log]]
-* "Download":http://github.com/bmatzelle/gow/downloads
+* [Download](http://github.com/bmatzelle/gow/downloads)
 * [[Executables list|executables_list]]
 * [[Frequently Asked Questions - FAQ|faq]]
 * [[Gow command|gow_command]]
-* "Unix command reference":http://www.pixelbeat.org/cmdline.html
+* [Unix command reference](http://www.pixelbeat.org/cmdline.html)
 
 ## History
 
-Gow was used by "Vuzit LLC":http://vuzit.com/ for years on production hardware as well as all development machines.  In order to share the great product with the world as well as improve the quality it was released as an open source on July 14, 2010.  This isn't the only open source project associated by Vuzit.  The company has released several open source products that work with it's DocuPub platform: "VuzitJava":http://wiki.github.com/vuzit/vuzitjava/, "VuzitRuby":http://wiki.github.com/vuzit/vuzitruby/, "VuzitPHP":http://wiki.github.com/vuzit/vuzitphp/ and "Vuzit.Net":http://wiki.github.com/vuzit/vuzit.net/.  
+Gow was used by [Vuzit LLC](http://vuzit.com/) for years on production hardware as well as all development machines.  In order to share the great product with the world as well as improve the quality it was released as an open source on July 14, 2010.  This isn't the only open source project associated by Vuzit.  The company has released several open source products that work with it's DocuPub platform: [VuzitJava](http://wiki.github.com/vuzit/vuzitjava/), [VuzitRuby](http://wiki.github.com/vuzit/vuzitruby/), [VuzitPHP](http://wiki.github.com/vuzit/vuzitphp/) and [Vuzit.Net](http://wiki.github.com/vuzit/vuzit.net/).  
 
 ## License
 
-All source code is released under the open source "MIT license":http://www.opensource.org/licenses/mit-license.php which allows you to use it in any proprietary product.  All binaries are licensed under various licenses, mainly GPL.  
+All source code is released under the open source [MIT license](http://www.opensource.org/licenses/mit-license.php) which allows you to use it in any proprietary product.  All binaries are licensed under various licenses, mainly GPL.  
 
 ## Feedback
 
