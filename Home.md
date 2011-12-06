@@ -37,7 +37,7 @@ Below are just a few of the [[130 applications|executables_list]] found in Gow.
 
 ## History
 
-Gow was used by [Vuzit LLC](http://vuzit.com/) for years on production hardware as well as all development machines.  In order to share the great product with the world as well as improve the quality it was released as an open source on July 14, 2010.  This isn't the only open source project associated by Vuzit.  The company has released several open source products that work with it's DocuPub platform: [VuzitJava](http://wiki.github.com/vuzit/vuzitjava/), [VuzitRuby](http://wiki.github.com/vuzit/vuzitruby/), [VuzitPHP](http://wiki.github.com/vuzit/vuzitphp/) and [Vuzit.Net](http://wiki.github.com/vuzit/vuzit.net/).  
+Gow was used by [Vuzit LLC](http://vuzit.com/) for years on production hardware as well as all development machines.  In order to share the great product with the world as well as improve the quality it was released as an open source on July 14, 2010.  This isn't the only open source project associated by Vuzit.  The company has released several open source products that work with the DocuPub platform: [VuzitJava](http://wiki.github.com/vuzit/vuzitjava/), [VuzitRuby](http://wiki.github.com/vuzit/vuzitruby/), [VuzitPHP](http://wiki.github.com/vuzit/vuzitphp/) and [Vuzit.Net](http://wiki.github.com/vuzit/vuzit.net/).  
 
 ## License
 
