@@ -89,6 +89,7 @@ Below is the full list of Gow executables with version numbers included.
 * rm 3.16
 * rman 3.0.7
 * rmdir 
+* rsync 2.6.3
 * scp 
 * sdiff 2.7
 * sed 3.02
