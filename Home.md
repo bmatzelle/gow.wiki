@@ -34,6 +34,7 @@ Below are just a few of the [[130 applications|executables_list]] found in Gow.
 * [[Frequently Asked Questions - FAQ|faq]]
 * [[Gow command|gow_command]]
 * [Unix command reference](http://www.pixelbeat.org/cmdline.html)
+* [[Additional resources|Additional-resources]]
 
 ## History
 
