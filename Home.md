@@ -46,4 +46,9 @@ All source code is released under the open source [MIT license](http://www.opens
 
 ## Feedback
 
-Please send feedback to bmatzelle [at] gmail [dot] com
+Please submit feedback via the [Gow Issues forum](https://github.com/bmatzelle/gow/issues).  
+
+## Other Similar Projects
+
+* [GNU utilities for Win32](http://unxutils.sourceforge.net/): Quite literally the grand-daddy of Unix utilities projects.  It hasn't been updated since 2003.  Gow originally borrowed from these utilities but has updated many of them and added all of the installer goodness that you've come to expect.  
+* [GnuWin](http://gnuwin32.sourceforge.net/): An excellent project with lots of utilities.  GnuWin might be for you if you just want one or two utilities rather than the Cygwin-"light" suite that Gow provides.  
