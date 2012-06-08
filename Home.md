@@ -2,7 +2,7 @@
 
 ## Introduction
 
-Gow (Gnu On Windows) is the lightweight alternative to Cygwin.  It uses a convenient [Windows installer](http://bit.ly/cop1wN) that installs about 130 extremely useful [[open source UNIX applications|executables_list]] compiled as native win32 binaries.  It is designed to be as small as possible, about 10 MB, as opposed to Cygwin which can run well over 100 MB depending upon options.  
+Gow (Gnu On Windows) is the lightweight alternative to Cygwin.  It uses a convenient [NSIS installer](http://bit.ly/cop1wN) that installs about 130 extremely useful [[open source UNIX applications|executables_list]] compiled as native win32 binaries.  It is designed to be as small as possible, about 10 MB, as opposed to Cygwin which can run well over 100 MB depending upon options.  
 
 ## Features and Benefits
 
