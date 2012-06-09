@@ -36,6 +36,7 @@ Below is the full list of Gow executables with version numbers included.
 * expand 5.1.2600.0
 * expr 1.9.4
 * factor 1.13
+* find 4.1 (called as _gfind_ to not overwrite the Windows find.exe)
 * fgrep 2.4.2
 * flex 2.5.4
 * fmt 2.0
