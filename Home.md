@@ -2,11 +2,11 @@
 
 ## Introduction
 
-Gow (Gnu On Windows) is the lightweight alternative to Cygwin.  It uses a convenient [NSIS installer](http://bit.ly/cop1wN) that installs about 130 extremely useful [[open source UNIX applications|executables_list]] compiled as native win32 binaries.  It is designed to be as small as possible, about 10 MB, as opposed to Cygwin which can run well over 100 MB depending upon options.  
+Gow (Gnu On Windows) is the lightweight alternative to Cygwin.  It uses a convenient [NSIS installer](http://bit.ly/cop1wN) that installs over 100 extremely useful [[open source UNIX applications|executables_list]] compiled as native win32 binaries.  It is designed to be as small as possible, about 18 MB, as opposed to Cygwin which can run well over 100 MB depending upon options.  
 
 ## Features and Benefits
 
-* *Ultra light*: Small, light subset (about 10 MB) of very [[useful UNIX binaries|executables_list]] that do not have decent installers (until now!).  
+* *Ultra light*: Small, light subset (about 18 MB) of very [[useful UNIX binaries|executables_list]] that do not have decent installers (until now!).  
 * *Shell window from any directory*: Adds a Windows Explorer shell window ([screenshot](http://bit.ly/9Pk1us)) so that you can right-click on any directory and open a command (cmd.exe) window from that directory.  
 * *Simple install/remove*: Easy to install and remove, all files contained in a single directory in a standard C:\Program Files path.  
 * *Included in PATH*: All binaries are conveniently installed into the Windows PATH so they are accessible from a command-line window.  
@@ -14,7 +14,7 @@ Gow (Gnu On Windows) is the lightweight alternative to Cygwin.  It uses a conven
 
 ## Win32 Utilities Overview
 
-Below are just a few of the [[130 applications|executables_list]] found in Gow.  
+Below are just a few of the [[100+ applications|executables_list]] found in Gow.  
 
 * *Shell scripting*: bash, zsh
 * *Compression*: gzip, zip, bzip2, compress
