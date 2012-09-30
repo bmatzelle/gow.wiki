@@ -1,5 +1,10 @@
 Below is list of the changes made between each Gow release.  
 
+h2. 0.7.0 (2012-09-30)
+
+* Fixed jwhois and tar issues with missing iconv 2.  
+* Added bash
+
 h2. 0.6.1 (2012-09-11)
 
 Added the missing libiconv2.dll file issue reported here: "https://github.com/bmatzelle/gow/issues/58":https://github.com/bmatzelle/gow/issues/58
