@@ -8,3 +8,5 @@ This is a place for frequently asked questions pertaining to Gow.
 ## The installer and associated scripts are licensed under the "MIT license":http://www.opensource.org/licenses/mit-license.php which means you can use it in commercial applications.  The rest are mostly released under the "GPL v2":http://www.opensource.org/licenses/gpl-license.html license.  
 # Does Gow have a command where it lists all of the available Unix commands?  
 ## Yes, the [[gow command|gow_command]] lists all available executables.  
+# [How] can I use Gow to execute a bash shell script on a windows system?
+## ???
