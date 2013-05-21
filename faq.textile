@@ -1,12 +1,12 @@
 This is a place for frequently asked questions pertaining to Gow.  
 
-# Does Gow work on 64-bit systems?  
-## Gow is compiled on 32-bit systems but it has been tested to work on 64-bit systems thanks to the fact that many of these systems have an emulation that supports 32-bit.  
-# Why is XYZ UNIX utility missing? 
-## Gow is trying to keep itself as slim and lightweight as possible but if there's a utility that you think belongs to the project then please submit a "tracker issue":http://github.com/bmatzelle/gow/issues or send an email to bmatzelle [at] gmail [dot] com.  
-# What license is Gow released under?  
-## The installer and associated scripts are licensed under the "MIT license":http://www.opensource.org/licenses/mit-license.php which means you can use it in commercial applications.  The rest are mostly released under the "GPL v2":http://www.opensource.org/licenses/gpl-license.html license.  
-# Does Gow have a command where it lists all of the available Unix commands?  
-## Yes, the [[gow command|gow_command]] lists all available executables.  
-# [How] can I use Gow to execute a bash shell script on a windows system?
-## ???
+# *Does Gow work on 64-bit systems?*
+  Gow is compiled on 32-bit systems but it has been tested to work on 64-bit systems thanks to the fact that many of these systems have an emulation that supports 32-bit.  
+# *Why is XYZ UNIX utility missing?*
+  Gow is trying to keep itself as slim and lightweight as possible but if there's a utility that you think belongs to the project then please submit a "tracker issue":http://github.com/bmatzelle/gow/issues or send an email to bmatzelle [at] gmail [dot] com.  
+# *What license is Gow released under?*
+  The installer and associated scripts are licensed under the "MIT license":http://www.opensource.org/licenses/mit-license.php which means you can use it in commercial applications.  The rest are mostly released under the "GPL v2":http://www.opensource.org/licenses/gpl-license.html license.  
+# *Does Gow have a command where it lists all of the available Unix commands?*
+  Yes, the [[gow command|gow_command]] lists all available executables.  
+# *[How] can I use Gow to execute a bash shell script on a windows system?*
+  bash is one of the executables packaged with Gow, and placed on the Windows path. Assuming Gow provides coverage for all commands used in your script, run <pre><code>bash script.sh [script options]</code></pre>. *Note:* The Gow 0.7.0 installer is missing a step that effects bash execution.  Please refer to "this":https://github.com/bmatzelle/gow/issues/65#issuecomment-16725415 fix.
