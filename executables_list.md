@@ -9,6 +9,7 @@ Below is the full list of Gow executables with version numbers included.
 * comm 5.3.0
 * cp 5.3.0
 * csplit 5.3.0
+* cURL 7.35.0
 * cut 5.3.0
 * dd 5.3.0
 * df 5.3.0
@@ -32,6 +33,7 @@ Below is the full list of Gow executables with version numbers included.
 * mkfifo 5.3.0
 * mknod 5.3.0
 * mv 5.3.0
+* Nano 2.3.1
 * nl 5.3.0
 * od 5.3.0
 * paste 5.3.0
@@ -90,11 +92,11 @@ Below is the full list of Gow executables with version numbers included.
 * pageant 0.62
 * patch 2.5.9-7
 * pcre3 7.0
-* plink 0.62
-* pscp 0.62
-* psftp 0.62
-* putty 0.62
-* puttygen 0.62
+* plink 0.63
+* pscp 0.63
+* psftp 0.63
+* putty 0.63
+* puttygen 0.63
 * recode 3.6
 * sed 4.2.1
 * sftp 
