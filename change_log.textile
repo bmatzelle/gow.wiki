@@ -1,5 +1,18 @@
 Below is list of the changes made between each Gow release.  
 
+h2. 0.8.0 (2014-02-15)
+
+This release finally makes Gow easy to update and release.  Hopefully this means that I'll have the time to work on it more and that others will be able to contribute as well. The release notes are below.  
+
+* Added ssh.bat alias for plink [ticket](https://github.com/bmatzelle/gow/issues/16)
+* Fixed tar libiconv-2.dll issue [ticket](https://github.com/bmatzelle/gow/issues/108)
+* Fixed version name issue [ticket](https://github.com/bmatzelle/gow/pull/22)
+* Added Nano 2.3.1 [ticket](https://github.com/bmatzelle/gow/issues/79)
+* Updated PuTTY to 0.63 [ticket](https://github.com/bmatzelle/gow/issues/101)
+* Renamed 'sort.exe' to 'gsort.exe' so the Unix version is used [ticket](https://github.com/bmatzelle/gow/issues/86)
+* Added cURL 7.35.0 [ticket](https://github.com/bmatzelle/gow/issues/39)
+* Added Vim 7.3_46 [ticket](https://github.com/bmatzelle/gow/issues/39)
+
 h2. 0.7.0 (2012-09-30)
 
 * Fixed jwhois and tar issues with missing iconv 2.  
