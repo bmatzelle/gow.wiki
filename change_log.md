@@ -20,11 +20,11 @@ h2. 0.7.0 (2012-09-30)
 
 h2. 0.6.1 (2012-09-11)
 
-Added the missing libiconv2.dll file issue reported here: "https://github.com/bmatzelle/gow/issues/58":https://github.com/bmatzelle/gow/issues/58
+Added the missing libiconv2.dll file issue [ticket](https://github.com/bmatzelle/gow/issues/58)
 
 h2. 0.6.0 (2012-09-10)
 
-This is the biggest release of Gow to date.  Nearly all binaries have been updated (some of which are 5+ years newer) so there are tons of new features and bug fixes for you.  For more information on the new versions please visit the [[list of executables|executables_list]].  All source code is included as well as a "separate download":https://github.com/downloads/bmatzelle/gow/gow-utilities-src-0.6.0.tar.
+This is the biggest release of Gow to date.  Nearly all binaries have been updated (some of which are 5+ years newer) so there are tons of new features and bug fixes for you.  For more information on the new versions please visit the [[list of executables|executables_list]].  All source code is included as well as a [separate download](https://github.com/downloads/bmatzelle/gow/gow-utilities-src-0.6.0.tar).
 
 h2. 0.5.0 (2011-11-20)
 
@@ -36,7 +36,7 @@ h2. 0.5.0 (2011-11-20)
 
 h2. 0.4.0 (2010-07-23)
 
-* Added bash 2.03 thanks to "Steve Kemp":http://www.steve.org.uk/Software/bash/.
+* Added bash 2.03 thanks to [Steve Kemp](http://www.steve.org.uk/Software/bash/).
 * Updated UnRar to 3.4.3.  
 * Updated putty, pageant, psftp, pscp and plink to 0.60.
 * Added "--list" option to the [[gow script|gow_command]] to list all executables.  Added "--version" and "--help" options too.  
