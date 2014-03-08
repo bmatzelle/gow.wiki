@@ -1,6 +1,11 @@
 Below is the full list of Gow executables with version numbers included.  
 
 * basename 5.3.0
+* bc 1.06
+* bison 2.4.1
+* bunzip2 1.0.5
+* bzip2 1.0.5
+* bzip2recover 1.0.5
 * cat 5.3.0
 * chgrp 5.3.0
 * chmod 5.3.0
@@ -9,25 +14,45 @@ Below is the full list of Gow executables with version numbers included.
 * comm 5.3.0
 * cp 5.3.0
 * csplit 5.3.0
+* curl 7.27.0
 * cURL 7.35.0
 * cut 5.3.0
+* dc 1.06
 * dd 5.3.0
 * df 5.3.0
+* diff 2.8.7
+* diff3 2.8.7
 * dircolors 5.3.0
 * dirname 5.3.0
+* dos2unix
 * du 5.3.0
+* egrep 2.5.4
 * env 5.3.0
 * expand 5.3.0
 * expr 5.3.0
 * factor 5.3.0
+* fgrep 2.5.4
+* flex 2.5.4a
 * fmt 5.3.0
 * fold 5.3.0
+* gawk 3.1.6
+* gfind 4.2.20
+* gow
+* grep 2.5.4
+* gsar 1.21
+* gzip 1.3.12-1
 * head 5.3.0
 * id 5.3.0
+* indent 2.2.10
 * join 5.3.0
+* jwhois 3.2.4
+* less 394
+* lesskey 394
 * ln 5.3.0
 * logname 5.3.0
 * ls 5.3.0
+* m4 1.4
+* make 3.8.1
 * md5sum 5.3.0
 * mkdir 5.3.0
 * mkfifo 5.3.0
@@ -36,16 +61,29 @@ Below is the full list of Gow executables with version numbers included.
 * Nano 2.3.1
 * nl 5.3.0
 * od 5.3.0
+* pageant 0.62
 * paste 5.3.0
+* patch 2.5.9-7
 * pathchk 5.3.0
+* pcre3 7.0
+* plink 0.63
 * pr 5.3.0
 * printenv 5.3.0
 * printf 5.3.0
+* pscp 0.63
+* psftp 0.63
+* putty 0.63
+* puttygen 0.63
 * pwd 5.3.0
+* recode 3.6
 * rm 5.3.0
 * rmdir 5.3.0
+* sed 4.2.1
 * seq 5.3.0
+* sftp
+* sh
 * sha1sum 5.3.0
+* shar 4.2.1
 * sleep 5.3.0
 * sort 5.3.0
 * split 5.3.0
@@ -54,6 +92,7 @@ Below is the full list of Gow executables with version numbers included.
 * sync 5.3.0
 * tac 5.3.0
 * tail 5.3.0
+* tar 1.13
 * tee 5.3.0
 * test 5.3.0
 * touch 5.3.0
@@ -61,56 +100,17 @@ Below is the full list of Gow executables with version numbers included.
 * uname 5.3.0
 * unexpand 5.3.0
 * uniq 5.3.0
-* wc 5.3.0
-* whoami 5.3.0
-* yes 5.3.0
-* bc 1.06
-* bison 2.4.1
-* bunzip2 1.0.5
-* bzip2 1.0.5
-* bzip2recover 1.0.5
-* curl 7.27.0
-* dc 1.06
-* diff 2.8.7
-* diff3 2.8.7
-* dos2unix 
-* egrep 2.5.4
-* gfind 4.2.20
-* fgrep 2.5.4
-* flex 2.5.4a
-* gawk 3.1.6
-* gow 
-* grep 2.5.4
-* gsar 1.21
-* gzip 1.3.12-1
-* indent 2.2.10
-* jwhois 3.2.4
-* less 394
-* lesskey 394
-* m4 1.4
-* make 3.8.1
-* pageant 0.62
-* patch 2.5.9-7
-* pcre3 7.0
-* plink 0.63
-* pscp 0.63
-* psftp 0.63
-* putty 0.63
-* puttygen 0.63
-* recode 3.6
-* sed 4.2.1
-* sftp 
-* sh 
-* shar 4.2.1
-* tar 1.13
-* unix2dos 
+* unix2dos
 * unrar 3.4.3
 * unshar 4.2.1
 * unzip 2.3
 * uudecode 4.2.1
-* vim  7.3_46
+* vim 7.3_46
+* wc 5.3.0
 * wget 1.11.4
-* whereis 
+* whereis
 * which 2.20
+* whoami 5.3.0
 * xargs 4.2.20
+* yes 5.3.0
 * zip 3.0
