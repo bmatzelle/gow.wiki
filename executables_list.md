@@ -1,5 +1,7 @@
 Below is the full list of Gow executables with version numbers included.  
 
+See [Unix command line reference](http://www.pixelbeat.org/cmdline.html)
+
 * basename 5.3.0
 * bc 1.06
 * bison 2.4.1
