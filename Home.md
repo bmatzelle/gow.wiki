@@ -34,7 +34,7 @@ Below are just a few of the [[100+ applications|executables_list]] found in Gow.
 - *SSH*: putty, psftp, pscp, pageant, plink
 - *Download/upload*: cURL, wget
 - *FTP*: NcFTP
-- *Editing*: vim
+- *Editing*: vim, nano
 - *Text search/view*: grep, agrep, less, cat, tail, head
 - *File system*: mv, cp, du, ls, pwd, rmdir, whereis
 - *Development*: make, diff, diff3, sleep, cvs, dos2unix, unix2dos
