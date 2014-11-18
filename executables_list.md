@@ -3,6 +3,7 @@ Below is the full list of Gow executables with version numbers included.
 See [Unix command line reference](http://www.pixelbeat.org/cmdline.html)
 
 * basename 5.3.0
+* bash 3.1.17
 * bc 1.06
 * bison 2.4.1
 * bunzip2 1.0.5
@@ -83,7 +84,6 @@ See [Unix command line reference](http://www.pixelbeat.org/cmdline.html)
 * sed 4.2.1
 * seq 5.3.0
 * sftp
-* sh
 * sha1sum 5.3.0
 * shar 4.2.1
 * sleep 5.3.0
