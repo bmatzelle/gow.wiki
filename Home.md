@@ -64,3 +64,4 @@ Please submit feedback via the [Gow Issues forum](https://github.com/bmatzelle/g
 - [GnuWin](http://gnuwin32.sourceforge.net/): An excellent project with lots of utilities.  GnuWin might be for you if you just want one or two utilities rather than the Cygwin-"light" suite that Gow provides.  
 - [MSYS](http://www.mingw.org/wiki/MSYS): From MinGW, well known as the basis for msysgit (in fact, if you have msysgit on your machine, then you already have these utilities).
 - [UWIN](http://www2.research.att.com/~astopen/download/uwin/uwin.html): Software package created by David Korn at AT&T which allows programs written for the operating system Unix be built and run on Microsoft Windows
+- [babun](http://babun.github.io/): a cygwin-based shell with oh-my-zsh, package manager and plugin architecture.
