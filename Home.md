@@ -1,7 +1,7 @@
 # Gow - The lightweight alternative to Cygwin
 
 **[Download Installer](https://github.com/bmatzelle/gow/releases)** |
-[Home Page](http://wiki.github.com/bmatzelle/gow/) |
+[Home Page](http://github.com/bmatzelle/gow/wiki) |
 [FAQ](http://wiki.github.com/bmatzelle/gow/faq)
 
 ## Introduction
