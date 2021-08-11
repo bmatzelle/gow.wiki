@@ -41,7 +41,7 @@ Below are just a few of the [[100+ applications|executables_list]] found in Gow.
 
 ## Other Links
 
-- [Release Notes](http://wiki.github.com/bmatzelle/gow/change_log)
+- [Release Notes](https://github.com/bmatzelle/gow/wiki/change_log)
 - [Contributing](https://github.com/bmatzelle/gow/wiki/contributing)
 - [Executables list](https://github.com/bmatzelle/gow/wiki/executables_list)
 - [Unix command reference](http://www.pixelbeat.org/cmdline.html)
