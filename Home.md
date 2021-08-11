@@ -2,7 +2,7 @@
 
 **[Download Installer](https://github.com/bmatzelle/gow/releases)** |
 [Home Page](http://github.com/bmatzelle/gow/wiki) |
-[FAQ](http://wiki.github.com/bmatzelle/gow/faq)
+[FAQ](https://github.com/bmatzelle/gow/wiki/faq)
 
 ## Introduction
 
